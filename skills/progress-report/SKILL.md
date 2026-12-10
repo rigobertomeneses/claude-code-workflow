@@ -17,7 +17,7 @@ are not an audit. **Read-only**: this skill never edits the plan.
 ```
 Plan <name> — ≈ 62 %  ████████████░░░░░░░░  Done 31/50
 F0 Base        100 %  ████████████████████
-F1 Workflow     80 %  ████████████████░░░░  (missing: CI badge)
+F1 Workflow     80 %  ████████████████░░░░  (missing: release notes)
 F2 API          10 %  ██░░░░░░░░░░░░░░░░░░
 ```
 

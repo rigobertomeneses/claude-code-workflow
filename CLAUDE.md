@@ -13,13 +13,14 @@ This repository **is** a Claude Code toolkit: skills, read-only reviewer agents,
 | `templates/` | `CLAUDE.md` and `settings.json` for a new project |
 | `examples/` | A complete fictional plan |
 | `docs/` | How the pieces fit, philosophy, decisions (ADR) |
-| `scripts/` | `validate.py` (CI) and `install.py` |
+| `scripts/` | `check.py` (all checks), `validate.py` and `install.py` |
 | `.claude/` | The configuration this repository uses on itself |
 
 ## Commands
 
 | Task | Command |
 |---|---|
+| All checks | `python scripts/check.py` |
 | Validate frontmatter and links | `python scripts/validate.py` |
 | Guard tests | `python -m unittest discover -s hooks/tests` |
 | Install (dry run) | `python scripts/install.py --project <path>` |

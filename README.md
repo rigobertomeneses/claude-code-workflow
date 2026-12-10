@@ -1,7 +1,5 @@
 # claude-code-workflow
 
-[![CI](https://github.com/rigobertomeneses/claude-code-workflow/actions/workflows/ci.yml/badge.svg)](https://github.com/rigobertomeneses/claude-code-workflow/actions/workflows/ci.yml)
-
 > Español · [English](#english)
 
 Mi forma de trabajar con **Claude Code** en proyectos reales, empaquetada para reutilizarla: skills que ordenan el
@@ -42,7 +40,7 @@ Con `--user` instala skills y agentes para todos tus proyectos (`~/.claude`). Nu
 
 - `scripts/validate.py` comprueba el frontmatter de cada skill, agente y regla, y todos los enlaces.
 - El hook tiene tests en los dos sentidos: bloquea lo que debe y deja pasar lo demás.
-- Ambos corren en GitHub Actions en cada push.
+- `python scripts/check.py` corre las dos cosas; se corre antes de cada versión.
 
 ## Qué haría distinto
 
@@ -89,7 +87,7 @@ without `--force`.
 ### Quality
 
 `scripts/validate.py` checks the frontmatter of every skill, agent and rule plus every link; the guard has tests for
-both directions. Both run on GitHub Actions on every push.
+both directions. `python scripts/check.py` runs both before every release.
 
 ### What I would do differently
 

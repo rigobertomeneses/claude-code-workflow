@@ -17,4 +17,4 @@ decision.
 
 ## Consequences
 
-A broken guard protects nothing until it is fixed, so it has tests for both directions and they run in CI.
+A broken guard protects nothing until it is fixed, so it has tests for both directions, run by `scripts/check.py` before every release.
